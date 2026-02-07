@@ -1,0 +1,15 @@
+{
+  "agent_name": "Career Hunt Manager",
+  "agent_id": "6986ee32a2547cc9271e7cf7",
+  "test_message": "I am a computer science student looking for Software Engineer Intern positions. I have skills in React, Node.js, Python, and have built 3 full-stack projects. I want remote positions with minimum 20000 INR stipend, paid only. Analyze my resume, find matching jobs from the last 7 days, and draft personalized cold emails.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T07:50:54.903904",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Agent stuck in recursion, aborting"
+  },
+  "raw_response": "Agent stuck in recursion, aborting"
+}

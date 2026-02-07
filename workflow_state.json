@@ -1,0 +1,64 @@
+{
+  "workflow_created": true,
+  "knowledge_base": {
+    "rag_id": "6986edc260cd1fd2d988dd1b",
+    "rag_name": "industrygoldstandardsaidac7bl",
+    "collection_name": "industrygoldstandardsaidac7bl",
+    "description": "Industry Gold Standards and AIDA Framework templates for resume auditing and email drafting"
+  },
+  "agents": {
+    "resume_auditor_agent": {
+      "agent_id": "6986edd6b4b2d097a3a443ab",
+      "name": "Resume Auditor Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "has_knowledge_base": true
+    },
+    "job_discovery_agent": {
+      "agent_id": "6986edf0f5a1ea08fb05f64c",
+      "name": "Job Discovery Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "has_knowledge_base": false
+    },
+    "email_drafter_agent": {
+      "agent_id": "6986ee0714a9517b94c5d250",
+      "name": "Email Drafter Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true
+    },
+    "email_delivery_agent": {
+      "agent_id": "6986ee1ca2547cc9271e7cf5",
+      "name": "Email Delivery Agent",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "has_gmail_integration": true
+    },
+    "career_hunt_manager": {
+      "agent_id": "6986ee32a2547cc9271e7cf7",
+      "name": "Career Hunt Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6986edd6b4b2d097a3a443ab",
+        "6986edf0f5a1ea08fb05f64c",
+        "6986ee0714a9517b94c5d250"
+      ]
+    }
+  },
+  "response_schemas": {
+    "resume_auditor_agent": "/app/nextjs-project/response_schemas/resume_auditor_agent_response.json",
+    "job_discovery_agent": "/app/nextjs-project/response_schemas/job_discovery_agent_response.json",
+    "email_drafter_agent": "/app/nextjs-project/response_schemas/email_drafter_agent_response.json",
+    "email_delivery_agent": "/app/nextjs-project/response_schemas/email_delivery_agent_response.json",
+    "career_hunt_manager": "/app/nextjs-project/response_schemas/career_hunt_manager_response.json"
+  },
+  "creation_timestamp": "2026-02-07T00:00:00Z",
+  "total_agents": 5
+}

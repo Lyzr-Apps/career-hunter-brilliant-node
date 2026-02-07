@@ -1,0 +1,62 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "6986ee1ca2547cc9271e7cf5",
+  "agent_purpose": "email_delivery",
+  "description": "Sends user-approved cold outreach emails via Gmail; confirms delivery status",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "sent_emails": [
+        {
+          "company": "string",
+          "role": "string",
+          "recipient": "string",
+          "status": "string",
+          "timestamp": "string"
+        }
+      ],
+      "total_sent": "number",
+      "failed_emails": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "sent_emails": [
+        {
+          "company": "Acme Corp",
+          "role": "Head of Partnerships",
+          "recipient": "jane.doe@acmecorp.com",
+          "status": "sent",
+          "timestamp": "2024-06-11T10:30:00Z"
+        },
+        {
+          "company": "Beta Innovations",
+          "role": "CTO",
+          "recipient": "john.smith@betainnov.com",
+          "status": "sent",
+          "timestamp": "2024-06-11T10:32:15Z"
+        }
+      ],
+      "total_sent": 2,
+      "failed_emails": []
+    },
+    "metadata": {
+      "agent_name": "Email Delivery Agent",
+      "timestamp": "2024-06-11T10:33:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:50:28.395792",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "It appears there is no connected Gmail account available to send emails. Please connect your Gmail account or provide the necessary authorization so I can proceed with email delivery. Let me know how you\u2019d like to continue."
+  },
+  "test_passed": false
+}

@@ -1,0 +1,51 @@
+{
+  "agent_name": "Resume Auditor Agent",
+  "agent_id": "6986edd6b4b2d097a3a443ab",
+  "agent_purpose": "resume_auditor",
+  "description": "Cross-references user resume against Industry Gold Standards KB; identifies exactly 3 flaws and provides revised bullet point examples",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "resume_flaws": [
+        {
+          "flaw": "string",
+          "revised_example": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "resume_flaws": [
+        {
+          "flaw": "Lack of quantifiable achievements - bullet points describe responsibilities without measurable impact or results",
+          "revised_example": "Instead of 'Managed social media accounts for the company,' use 'Grew Instagram engagement by 145% over 6 months, resulting in 2,300+ new followers and 15% increase in website traffic from social channels'"
+        },
+        {
+          "flaw": "Weak action verbs and passive language that diminishes professional impact",
+          "revised_example": "Instead of 'Was responsible for helping customers with their issues,' use 'Resolved 95% of customer inquiries on first contact, maintaining a 4.8/5.0 satisfaction rating across 500+ support tickets'"
+        },
+        {
+          "flaw": "Generic, non-specific descriptions that fail to demonstrate unique value or specialized skills",
+          "revised_example": "Instead of 'Worked on various projects to improve team efficiency,' use 'Streamlined project workflow by implementing Asana task management system, reducing project delivery time by 30% and eliminating 12 hours of weekly status meetings'"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resume Auditor Agent",
+      "timestamp": "2025-01-20T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:49:51.395025",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"resume_flaws\": [\n      {\n        \"flaw\": \"Lack of quantifiable achievements and measurable impact - likely describes responsibilities without demonstrating concrete results or scale\",\n        \"revised_example\": \"Engineered a full-stack food delivery application using React and Python, serving 500+ active users across 3 college campuses and processing 200+ orders weekly with 99.5% uptime\"\n      },\n      {\n        \"flaw\": \"Weak or passive action verbs that don't demonstrate technical leadership and impact\",\n        \"revised_example\": \"Architected and deployed RESTful API endpoints using Python Flask, reducing average response time by 40% (from 500ms to 300ms) and handling 10,000+ daily requests during peak hours\"\n      },\n      {\n        \"flaw\": \"Missing technical depth and specificity about tools, methodologies, and problem-solving - likely lists technologies without showing how they solved real problems\",\n        \"revised_example\": \"Optimized React component rendering by implementing React.memo and useMemo hooks, decreasing page load time by 35% and improving Lighthouse performance score from 62 to 91\"\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Resume Auditor Agent\",\n    \"timestamp\": \"2025-01-12T10:30:00Z\"\n  }\n}\n```"
+  },
+  "test_passed": false
+}

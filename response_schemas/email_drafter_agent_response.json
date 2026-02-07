@@ -1,0 +1,64 @@
+{
+  "agent_name": "Email Drafter Agent",
+  "agent_id": "6986ee0714a9517b94c5d250",
+  "agent_purpose": "email_drafter",
+  "description": "Creates hyper-personalized cold emails using AIDA framework from KB; matches user skills to job requirements; includes low-friction CTA",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "email_drafts": [
+        {
+          "company": "string",
+          "role": "string",
+          "recipient_email": "string",
+          "subject": "string",
+          "body": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "email_drafts": [
+        {
+          "company": "Google",
+          "role": "Product Intern",
+          "recipient_email": "sarah.johnson@google.com",
+          "subject": "Innovative Product Thinker Excited to Intern at Google",
+          "body": "Hi Sarah,\n\nI\u2019m excited to reach out regarding the Product Intern position at Google. Your team's commitment to transforming user experiences is inspiring\u2014and as someone passionate about product management, it instantly caught my attention.\n\nWith hands-on experience launching two mobile apps from concept to app store, and a strong foundation in user research, I\u2019ve learned to translate user insights into actionable product features. I thrive in environments where creativity and data-driven decisions intersect to make impactful products.\n\nI am eager to bring my user-focused mindset and execution skills to Google, where I can continue learning from innovative teams while contributing to meaningful projects. \n\nWould you be open to a short call or coffee chat this week to explore how my background aligns with your team\u2019s current initiatives?\n\nThank you for your time, and I look forward to connecting!\n\nBest,\n[Your Name]"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Drafter Agent",
+      "timestamp": "2024-06-15T19:35:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:50:20.921113",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "email_drafts": [
+        {
+          "company": "Google",
+          "role": "Product Intern",
+          "recipient_email": "sarah.johnson@google.com",
+          "subject": "Innovative Product Thinker Excited to Intern at Google",
+          "body": "Hi Sarah,\n\nI\u2019m excited to reach out regarding the Product Intern position at Google. Your team's commitment to transforming user experiences is inspiring\u2014and as someone passionate about product management, it instantly caught my attention.\n\nWith hands-on experience launching two mobile apps from concept to app store, and a strong foundation in user research, I\u2019ve learned to translate user insights into actionable product features. I thrive in environments where creativity and data-driven decisions intersect to make impactful products.\n\nI am eager to bring my user-focused mindset and execution skills to Google, where I can continue learning from innovative teams while contributing to meaningful projects. \n\nWould you be open to a short call or coffee chat this week to explore how my background aligns with your team\u2019s current initiatives?\n\nThank you for your time, and I look forward to connecting!\n\nBest,\n[Your Name]"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Drafter Agent",
+      "timestamp": "2024-06-15T19:35:00Z"
+    }
+  },
+  "test_passed": true
+}

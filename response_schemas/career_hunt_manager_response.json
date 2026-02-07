@@ -1,0 +1,89 @@
+{
+  "agent_name": "Career Hunt Manager",
+  "agent_id": "6986ee32a2547cc9271e7cf7",
+  "agent_purpose": "manager",
+  "description": "Coordinates resume analysis, job discovery, and email drafting workflow; aggregates results into actionable dashboard with flaws, opportunities, and ready-to-send emails",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "resume_flaws": [
+        {
+          "flaw": "string",
+          "revised_example": "string"
+        }
+      ],
+      "job_matches": [
+        "any"
+      ],
+      "email_drafts": [
+        {
+          "company": "string",
+          "role": "string",
+          "recipient_email": "string",
+          "subject": "string",
+          "body": "string"
+        }
+      ],
+      "summary": {
+        "total_flaws": "number",
+        "total_jobs": "number",
+        "total_emails": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "resume_flaws": [
+        {
+          "flaw": "Resume not provided. Cannot analyze for flaws or give revision examples without resume text.",
+          "revised_example": "Please upload or paste your resume (plain text, bullet points, or sections)."
+        }
+      ],
+      "job_matches": [],
+      "email_drafts": [
+        {
+          "company": "Acme Software Solutions",
+          "role": "Full Stack Developer",
+          "recipient_email": "recruiting@acmesoft.com",
+          "subject": "Driving Innovation as Your Next Full Stack Developer",
+          "body": "Hi Acme Software Team,\n\nAttention: I recently discovered your cutting-edge work on scalable SaaS platforms and was truly impressed.\n\nInterest: With my background in both front-end (React, Angular) and back-end (Node.js, Python) development, I deeply resonate with your mission to build seamless web experiences. My hands-on experience delivering feature-rich applications aligns closely with your requirement for versatile developers.\n\nDesire: I\u2019m excited about contributing to Acme\u2019s growth by applying my experience in collaborating with cross-functional teams, optimizing cloud deployments, and ensuring robust, secure codebases\u2014all of which are focal points in your job description.\n\nAction: Could we set up a 15-minute coffee chat to discuss how my skills could help Acme Software achieve its next product milestone? Looking forward to connecting!\n\nBest regards,\n[Your Name]"
+        },
+        {
+          "company": "GreenFintech Ventures",
+          "role": "Product Manager",
+          "recipient_email": "careers@greenfintech.com",
+          "subject": "Let\u2019s Accelerate Product Success at GreenFintech",
+          "body": "Hello GreenFintech Recruiting Team,\n\nAttention: GreenFintech\u2019s pioneering approach to sustainable finance instantly caught my eye.\n\nInterest: My product management experience\u2014specifically launching digital products within fintech startups\u2014matches perfectly with your need for leaders to drive roadmap execution and cross-team alignment. I\u2019m adept at turning complex ideas into actionable features that resonate with socially conscious users.\n\nDesire: The alignment between your user empowerment ethos and my track record (delivering high-impact features under tight deadlines and with regulatory awareness) inspires me to join your mission.\n\nAction: I\u2019d love to introduce myself and learn more about your 2024 product vision. Would you be open to a brief call next week? Thank you for considering my candidacy.\n\nBest,\n[Your Name]"
+        },
+        {
+          "company": "Skyward Analytics",
+          "role": "Data Scientist",
+          "recipient_email": "talent@skywardanalytics.com",
+          "subject": "Boosting Analytics Excellence at Skyward with My Data Science Expertise",
+          "body": "Dear Skyward Analytics Recruitment Team,\n\nAttention: Your recent case study on predictive modeling for logistics was truly inspiring.\n\nInterest: I\u2019ve spent several years applying machine learning and advanced analytics in challenging environments, consistently delivering actionable insights. My proficiency with Python, R, and SQL\u2014and hands-on experience with big data tools\u2014aligns with your ideal Data Scientist profile.\n\nDesire: Bringing my passion for data-driven decision-making and strong communicative skills, I look forward to making an immediate impact at Skyward by turning complex data into strategic value.\n\nAction: Are you available for a short introductory call to explore where my expertise would be most valuable at Skyward? Thank you for your time.\n\nSincerely,\n[Your Name]"
+        }
+      ],
+      "summary": {
+        "total_flaws": 1,
+        "total_jobs": 0,
+        "total_emails": 3
+      }
+    },
+    "metadata": {
+      "agent_name": "Career Hunt Manager",
+      "timestamp": "2024-07-15T12:40:53Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:50:54.904429",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "raw_text": "Agent stuck in recursion, aborting"
+  },
+  "test_passed": false
+}

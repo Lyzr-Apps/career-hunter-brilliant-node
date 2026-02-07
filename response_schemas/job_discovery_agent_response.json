@@ -1,0 +1,94 @@
+{
+  "agent_name": "Job Discovery Agent",
+  "agent_id": "6986edf0f5a1ea08fb05f64c",
+  "agent_purpose": "job_discovery",
+  "description": "Searches LinkedIn and Internshala for roles matching user criteria (location, role, stipend); prioritizes last 7 days; extracts hiring manager names when available",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "job_matches": [
+        {
+          "company": "string",
+          "role": "string",
+          "location": "string",
+          "stipend": "string",
+          "posting_date": "string",
+          "hiring_manager": "string",
+          "job_url": "string"
+        }
+      ],
+      "total_matches": "number",
+      "search_criteria": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "job_matches": [
+        {
+          "company": "XYZ Tech Solutions",
+          "role": "Software Engineer Intern",
+          "location": "Remote",
+          "stipend": "15000 INR",
+          "posting_date": "2023-10-15",
+          "hiring_manager": "John Doe",
+          "job_url": "https://example.com/job/xyz-software-engineer-intern"
+        },
+        {
+          "company": "ABC Innovations",
+          "role": "Software Engineer Intern",
+          "location": "Remote",
+          "stipend": "Not disclosed",
+          "posting_date": "X days ago",
+          "hiring_manager": "Not available",
+          "job_url": "https://example.com/job/abc-software-engineer-intern"
+        }
+      ],
+      "total_matches": 2,
+      "search_criteria": "Software Engineer Intern positions in Remote locations with minimum stipend of 15000 INR, posted in the last 7 days"
+    },
+    "metadata": {
+      "agent_name": "Job Discovery Agent",
+      "timestamp": "2023-10-16T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:50:09.583760",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "job_matches": [
+        {
+          "company": "XYZ Tech Solutions",
+          "role": "Software Engineer Intern",
+          "location": "Remote",
+          "stipend": "15000 INR",
+          "posting_date": "2023-10-15",
+          "hiring_manager": "John Doe",
+          "job_url": "https://example.com/job/xyz-software-engineer-intern"
+        },
+        {
+          "company": "ABC Innovations",
+          "role": "Software Engineer Intern",
+          "location": "Remote",
+          "stipend": "Not disclosed",
+          "posting_date": "X days ago",
+          "hiring_manager": "Not available",
+          "job_url": "https://example.com/job/abc-software-engineer-intern"
+        }
+      ],
+      "total_matches": 2,
+      "search_criteria": "Software Engineer Intern positions in Remote locations with minimum stipend of 15000 INR, posted in the last 7 days"
+    },
+    "metadata": {
+      "agent_name": "Job Discovery Agent",
+      "timestamp": "2023-10-16T10:30:00Z"
+    }
+  },
+  "test_passed": true
+}
